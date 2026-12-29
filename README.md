@@ -1,71 +1,70 @@
-[![Check me out on LinkedIn](https://img.shields.io/badge/Galen%20Rice-blue?logo=linkedin&logoColor=white&style=for-the-badge)][linkedin]
+[![Check me out on LinkedIn](https://img.shields.io/badge/G%20Rice%20on%20LinkedIn-blue?logo=linkedin&logoColor=white&style=for-the-badge)][linkedin]
 
-👋🏻 I'm Galen (he/him),
-a professional developer with broad webdev knowledge who specializes in backend engineering since 2014,
-particularly using Python frameworks like [FastAPI], [Django], and [Polars].
-More recently I've been learning Rust,
-looking for ways to augment or replace existing processes with more efficient tooling.
+👋🏻 I'm G,
+a full-stack developer with broad webdev knowledge who specializes in backend engineering since 2014.
 
-I'm also quite fond of building developer-centric tooling, processes, and documentation.
+- Fluent in **[Python]** since the start of my career,
+using frameworks like [FastAPI], [Django], and [Flask].
+Also quite enamored with [Polars] and want to use it more often, particularly converting old [Pandas] workflows!
 
----
+- Dabbling in **[Rust]** and **[Golang]** for personal tools and learning.
 
-<table align="center"><tr><td align="center">
+- Strong with **Typescript**, preferring React (mostly [Next.js]), but also familiar with [Angular] especially in enterprise settings.
 
-[![My GitHub Stats](https://github-readme-stats-one-bice.vercel.app/api?username=griceturrble&show_icons=true&theme=dark&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&include_all_commits=true&count_private=true)](https://github.com/anuraghazra/github-readme-stats#gh-dark-mode-only)
+- Proficient with [GitHub Actions] (I've written a few composite actions, too!), while *begrudgingly* familiar with Jenkins.
 
-[![My GitHub Stats](https://github-readme-stats-one-bice.vercel.app/api?username=griceturrble&show_icons=true&theme=default&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&include_all_commits=true&count_private=true)](https://github.com/anuraghazra/github-readme-stats#gh-light-mode-only)
+- Learning more every day about [Kubernetes], mostly through use of GKE (Google Kubernetes Engine, on GCP) and OpenShift running on-prem.
 
-</td>
-<td align="center">
+- I use AI tooling as needed, using [OpenCode] for personal projects, though in enterprise you often don't get a choice, so I use whatever.
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=griceturrble&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+## AI stuff
 
-</td></tr></table>
+Yes, I use AI tooling, in moderation.
+They are tools, and they are useful until they aren't.
+Plus it's often more expensive and wasteful to rely on vibes
+when one can simply slow down and think through a problem.
 
----
+I prefer [OpenCode] as a harness using Claude models, defaulting to Sonnet for efficiency.
+I like just using the free token quota for personal projects.
+When I hit a limit, *I stop*:
+that's a good indication it's time for downtime. 🙂
 
-## ⚙ Working with...
+## Downtime
 
-- Python
-- React (mostly Next.js)
-- [FastAPI], [Django], [Flask]
-- [Polars], [Pandas]
-- Docker, Kubernetes, Helm charts
-- [Tilt]
-- PostgreSQL
-- GitHub Actions
-- GCP (BigQuery, BigTable, PubSub, GKE)
-- [MkDocs] static sites (preference for [Material for MkDocs])
+When I've got free time ~~or GitHub has another outage~~ *(cough)*,
+I spend it with my partner and our two wonderful kids,
+trying to see as much of the world as we can.
+Otherwise I play open-world video games,
+complicated board games,
+and *Magic: The Gathering* casual commander.
 
-## 🛠 Familiar with (though no expert in)...
+I do code for fun sometimes,
+often something for our [Home Assistant]
+or just something to play around with family and friends.
+Perpetually reinventing a personal cooking recipe site
+(they're never quite easy and useful enough, are they?).
 
-- JavaScript
-- TypeScript
-- TailwindCSS
-- C# (ASP.NET)
-- Rust
-- [PyO3]
+## More?
 
-## Other stuff
+For more details,
+please check out
+my [personal site](https://griceturrble.com)
+and my [LinkedIn] profile.
 
-For details on my work history,
-please check out my [LinkedIn].
-
-## 🙏🏻 Sponsorship
-
-Do you like the work I'm doing and want to see more?
-Please consider [leaving a tip][sponsorship]!
-
+[angular]: https://angular.dev/
 [django]: https://www.djangoproject.com/
 [fastapi]: https://fastapi.tiangolo.com/
-[flask]: https://flask.palletsprojects.com/en/3.0.x/
+[flask]: https://flask.palletsprojects.com/en/stable/
+[github actions]: https://docs.github.com/en/actions
+[golang]: https://go.dev/
+[home assistant]: https://www.home-assistant.io/
+[kubernetes]: https://kubernetes.io/
 [linkedin]: https://www.linkedin.com/in/thegman/
-[material for mkdocs]: https://squidfunk.github.io/mkdocs-material/
-[mkdocs]: https://www.mkdocs.org/
+[next.js]: https://nextjs.org/
 [pandas]: https://pandas.pydata.org/pandas-docs/stable/index.html
-[loco-rust]: https://loco.rs/
 [polars]: https://pola.rs/
 [pyo3]: https://github.com/PyO3/pyo3
-[sponsorship]: https://github.com/sponsors/GriceTurrble
+[python]: https://www.python.org/
+[rust]: https://rust-lang.org/
 [tilt]: https://tilt.dev/
+[opencode]: https://opencode.ai/
